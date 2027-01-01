@@ -21,7 +21,7 @@ For the moment, we are not writing any fundamentally new tools. We will be using
 
 ## intended repo layout
 
-lab-router/
+box-router/
 ├── cmd/
 │   ├── boxrouterd/        # Go: The core daemon (API, state manager, reconciler)
 │   └── bxrtrctl/         # Go: The admin CLI (Cobra client talking to boxrouterd)
